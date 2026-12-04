@@ -5,7 +5,7 @@ Created by glacialr - all rights reserved, use for sale is prohibited
 
 You need to have Python downloaded on your PC
 
-First of all, you need to run "pip install opencv-python numpy" in your terminal to install the dependencies (only if you don't already have them installed)
+First of all, you need to run `pip install opencv-python numpy` in your terminal to install the dependencies (only if you don't already have them installed)
 
 For the video to play, you must have both the video file and this .py document in the same folder
 
