@@ -43,9 +43,6 @@ def frame_to_ascii(frame: np.ndarray, width: int = WIDTH, use_color: bool = USE_
 
     return "\n".join(lines)
 
-# If you use it in a video, please credit my GitHub profile (glacialr)
-# Created by glacialr - all rights reserved, use for sale is prohibited
-
 def play_ascii_video(video_path: str = VIDEO_PATH, width: int = WIDTH, use_color: bool = USE_COLOR):
     cap = cv2.VideoCapture(video_path)
     if not cap.isOpened():
